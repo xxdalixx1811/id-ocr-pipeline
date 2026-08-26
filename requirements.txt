@@ -1,0 +1,9 @@
+# core pipeline (src/)
+opencv-python
+pytesseract
+pillow
+numpy
+
+# ML experiments (experiments/)
+torch
+easyocr

@@ -1,0 +1,12 @@
+# environment
+venv/
+__pycache__/
+*.pyc
+
+# regeneratable datasets and model weights
+*.npy
+*.pt
+
+# regeneratable test/debug images (run the scripts to recreate these)
+experiments/*prediction*.png
+experiments/real_card_box_test.png
